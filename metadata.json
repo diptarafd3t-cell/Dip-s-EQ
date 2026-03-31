@@ -1,0 +1,5 @@
+{
+  "name": "Bass Boost Equalizer",
+  "description": "A high-quality 10-band audio equalizer with a 20dB bass boost preset, real-time visualizer, and dark theme.",
+  "requestFramePermissions": []
+}
